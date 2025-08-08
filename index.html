@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Деревянные шкафы для копчения и вяления</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+        .quiz-option {
+            transition: all 0.3s ease;
+        }
+        .quiz-option:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .result-card {
+            animation: fadeInUp 0.6s ease;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .wood-bg {
+            background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('https://placehold.co/800x400/8B4513/FFFFFF?text=Натуральное+дерево') center/cover;
+        }
+        .whatsapp-btn {
+            background-color: #25D366;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-amber-50 text-gray-800">
+    <div class="container mx-auto px-4 py-8 max-w-6xl">
+        <!-- Header -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-amber-900 mb-4">🔥 Выберите свой идеальный шкаф для копчения и вяления</h1>
+            <p class="text-xl text-amber-800 font-semibold">Деревянный, ручной работы, 2 в 1 — собираем под заказ</p>
+            <p class="text-lg mt-2 text-gray-600">Собираем под заказ — только из натурального дерева. Долговечно. Эстетично. По-настоящему вкусно.</p>
+        </header>
+
+        <!-- Hero Section -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-12 text-center wood-bg text-white">
+            <h2 class="text-3xl font-bold mb-4">Вы мечтаете о домашнем копчении, как в деревне у бабушки?</h2>
+            <p class="text-xl mb-6">Хотите вяленое мясо, рыбу и колбасы без консервантов — свежими, ароматными, по-семейному?</p>
+            <p class="text-2xl font-bold">Тогда наш <span class="bg-amber-200 text-amber-900 px-3 py-1 rounded-full">деревянный шкаф 2 в 1</span> создан именно для вас.</p>
+        </div>
+
+        <!-- Why Choose Us -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-12">
+            <h2 class="text-3xl font-bold text-center text-amber-900 mb-8">Почему выбирают нас?</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="text-center p-6 bg-amber-50 rounded-xl">
+                    <div class="text-4xl mb-4">✅</div>
+                    <h3 class="text-xl font-semibold mb-2">Натуральное дерево</h3>
+                    <p>Дуб, липа или ольха на выбор — только экологичные материалы</p>
+                </div>
+                <div class="text-center p-6 bg-amber-50 rounded-xl">
+                    <div class="text-4xl mb-4">✅</div>
+                    <h3 class="text-xl font-semibold mb-2">Ручная сборка</h3>
+                    <p>Каждый шкаф собирается под заказ с идеальной подгонкой</p>
+                </div>
+                <div class="text-center p-6 bg-amber-50 rounded-xl">
+                    <div class="text-4xl mb-4">✅</div>
+                    <h3 class="text-xl font-semibold mb-2">2 в 1</h3>
+                    <p>Горячее/холодное копчение + вяление в одном шкафу</p>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6 mt-6">
+                <div class="text-center p-6 bg-amber-50 rounded-xl">
+                    <div class="text-4xl mb-4">✅</div>
+                    <h3 class="text-xl font-semibold mb-2">Традиционные технологии</h3>
+                    <p>Без лишней электроники — только природные материалы</p>
+                </div>
+                <div class="text-center p-6 bg-amber-50 rounded-xl">
+                    <div class="text-4xl mb-4">✅</div>
+                    <h3 class="text-xl font-semibold mb-2">Гарантия и доставка</h3>
+                    <p>Гарантия 2 года, доставка по всей России</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Section -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-12" id="quiz-section">
+            <h2 class="text-3xl font-bold text-center text-amber-900 mb-8">🧩 Пройдите быстрый квиз — и мы подберём ваш идеальный шкаф за 60 секунд</h2>
+            
+            <div class="space-y-8" id="quiz-questions">
+                <!-- Question 1 -->
+                <div class="quiz-question" data-question="1">
+                    <h3 class="text-xl font-semibold mb-4">1. Как часто вы планируете коптить?</h3>
+                    <div class="grid gap-4">
+                        <label class="quiz-option block p-4 border-2 border-gray-200 rounded-xl cursor-pointer hover:border-amber-400 hover:bg-amber-50">
+                            <input type="radio" name="frequency" value="monthly" class="mr-3">
+                            Раз в месяц — для семьи
+                        </label>
+                        <label class="quiz-option block p-4 border-2 border-gray-200 rounded-xl cursor-pointer hover:border-amber-400 hover:bg-amber-50">
+                            <input type="radio" name="frequency" value="weekly" class="mr-3">
+                            1–2 раза в неделю — для себя и друзей
+                        </label>
+                        <label class="quiz-option block p-4 border-2 border-gray-200 rounded-xl cursor-pointer hover:border-amber-400 hover:bg-amber-50">
+                            <input type="radio" name="frequency" value="often" class="mr-3">
+                            Часто — возможно, даже на продажу
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="quiz-question" data-question="2">
+                    <h3 class="text-xl font-semibold mb-4">2. Какой объём загрузки вам нужен?</h3>
+                    <div class="grid gap-4">
+                        <label class="quiz-option block p-4 border-2 border-gray-200 rounded-xl cursor-pointer hover:border-amber-400 hover:bg-amber-50">
+                            <input type="radio" name="capacity" value="small" class="mr-3">
+                            До 10 кг — для небольшой семьи
+                        </label>
+                        <label class="quiz-option block p-4 border-2 border-gray-200 rounded-xl cursor-pointer hover:border-amber-400 hover:bg-amber-50">
+                            <input type="radio" name="capacity" value="large" class="mr-3">
+                            От 10 до 20 кг — для большой семьи или гостей
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="quiz-question" data-question="3">
+                    <h3 class="text-xl font-semibold mb-4">3. Где будет стоять шкаф?</h3>
+                    <div class="grid gap-4">
+                        <label class="quiz-option block p-4 border-2 border-gray-200 rounded-xl cursor-pointer hover:border-amber-400 hover:bg-amber-50">
+                            <input type="radio" name="location" value="outdoor" class="mr-3">
+                            На даче или в гараже
+                        </label>
+                        <label class="quiz-option block p-4 border-2 border-gray-200 rounded-xl cursor-pointer hover:border-amber-400 hover:bg-amber-50">
+                            <input type="radio" name="location" value="indoor" class="mr-3">
+                            В доме или на кухне (важна эстетика)
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="quiz-question" data-question="4">
+                    <h3 class="text-xl font-semibold mb-4">4. Цените ли вы ручную работу и натуральные материалы?</h3>
+                    <div class="grid gap-4">
+                        <label class="quiz-option block p-4 border-2 border-gray-200 rounded-xl cursor-pointer hover:border-amber-400 hover:bg-amber-50">
+                            <input type="radio" name="materials" value="yes" class="mr-3">
+                            Да, это важно — пусть будет красиво и экологично
+                        </label>
+                        <label class="quiz-option block p-4 border-2 border-gray-200 rounded-xl cursor-pointer hover:border-amber-400 hover:bg-amber-50">
+                            <input type="radio" name="materials" value="functionality" class="mr-3">
+                            Главное — функциональность
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-8">
+                <button id="next-btn" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-8 rounded-xl text-lg transition duration-300">
+                    Следующий вопрос
+                </button>
+                <button id="result-btn" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-xl text-lg transition duration-300 hidden">
+                    Получить результат
+                </button>
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <div id="results-section" class="hidden">
+            <div class="bg-white rounded-2xl shadow-xl p-8 mb-12 result-card">
+                <h2 class="text-3xl font-bold text-center text-amber-900 mb-8">🎯 На основе ваших ответов — вот что мы предлагаем:</h2>
+                
+                <div id="recommended-product" class="grid md:grid-cols-2 gap-8">
+                    <!-- Product will be inserted here by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Why Wood Section -->
+            <div class="bg-white rounded-2xl shadow-xl p-8 mb-12 text-center">
+                <h2 class="text-3xl font-bold text-amber-900 mb-6">🌲 Почему дерево — лучший выбор?</h2>
+                <blockquote class="text-xl italic text-gray-700 mb-4">
+                    "Металл и пластик убивают аромат. Дерево дышит, впитывает дым и отдаёт его продуктам — это как старинная бочка для вина."
+                </blockquote>
+                <p class="text-lg text-amber-800">— Наш мастер, 15 лет в деревообработке</p>
+            </div>
+
+            <!-- How to Order -->
+            <div class="bg-white rounded-2xl shadow-xl p-8 mb-12">
+                <h2 class="text-3xl font-bold text-center text-amber-900 mb-8">🛠️ Как заказать?</h2>
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="bg-amber-100 text-amber-800 w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">1</div>
+                        <p>Пройдите квиз или оставьте заявку</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-amber-100 text-amber-800 w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">2</div>
+                        <p>Мы свяжемся с вами для уточнения деталей</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-amber-100 text-amber-800 w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">3</div>
+                        <p>Собираем шкаф вручную за 7–14 дней</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-amber-100 text-amber-800 w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">4</div>
+                        <p>Доставляем по России — бережно упакованным</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bonus -->
+            <div class="bg-gradient-to-r from-amber-500 to-amber-600 rounded-2xl shadow-xl p-8 mb-12 text-white text-center">
+                <h2 class="text-3xl font-bold mb-4">🎁 Бонус при заказе до конца месяца:</h2>
+                <p class="text-xl">Подарочная книга рецептов — «Домашнее копчение: от бекона до форели»</p>
+            </div>
+
+            <!-- Final CTA -->
+            <div class="bg-white rounded-2xl shadow-xl p-8 text-center">
+                <h2 class="text-3xl font-bold text-amber-900 mb-4">Ваш шкаф — не просто техника.</h2>
+                <p class="text-2xl mb-6">Это настроение, аромат и традиции, воплощённые в дереве.</p>
+                <p class="text-xl font-bold text-amber-800 mb-8">🔥 Начните коптить по-настоящему — уже через 2 недели у вас будет свой шкаф, сделанный специально для вас.</p>
+                
+                <a href="https://wa.me/79876203655" class="whatsapp-btn mx-auto mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.618.922.935-3.529-.238-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.356 22.524l4.844-1.273a11.754 11.754 0 005.9 1.414h.003c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    Написать на WhatsApp прямо сейчас
+                </a>
+                <p class="text-lg">+7 (987) 620-36-55</p>
+                
+                <p class="text-sm text-gray-500 mt-6">📞 Остались вопросы? Напишите нам в WhatsApp — поможем выбрать идеальный вариант.</p>
+                <p class="text-sm text-gray-500 mt-2">💡 <strong>P.S.</strong> Уже 317 шкафов собрано вручную. 96% клиентов рекомендуют нас друзьям.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const questions = document.querySelectorAll('.quiz-question');
+            const nextBtn = document.getElementById('next-btn');
+            const resultBtn = document.getElementById('result-btn');
+            const resultsSection = document.getElementById('results-section');
+            const recommendedProduct = document.getElementById('recommended-product');
+            
+            let currentQuestion = 0;
+            const answers = {};
+            
+            // Show first question
+            showQuestion(currentQuestion);
+            
+            // Next button click
+            nextBtn.addEventListener('click', function() {
+                // Save current answer
+                const currentInputs = questions[currentQuestion].querySelectorAll('input[type="radio"]');
+                let selected = false;
+                currentInputs.forEach(input => {
+                    if (input.checked) {
+                        answers[input.name] = input.value;
+                        selected = true;
+                    }
+                });
+                
+                if (!selected) {
+                    alert('Пожалуйста, выберите ответ');
+                    return;
+                }
+                
+                currentQuestion++;
+                
+                if (currentQuestion >= questions.length - 1) {
+                    nextBtn.classList.add('hidden');
+                    resultBtn.classList.remove('hidden');
+                }
+                
+                if (currentQuestion < questions.length) {
+                    showQuestion(currentQuestion);
+                } else {
+                    showResults();
+                }
+            });
+            
+            // Result button click
+            resultBtn.addEventListener('click', function() {
+                // Save last answer
+                const currentInputs = questions[currentQuestion].querySelectorAll('input[type="radio"]');
+                currentInputs.forEach(input => {
+                    if (input.checked) {
+                        answers[input.name] = input.value;
+                    }
+                });
+                
+                showResults();
+            });
+            
+            function showQuestion(index) {
+                questions.forEach((q, i) => {
+                    q.style.display = i === index ? 'block' : 'none';
+                });
+            }
+            
+            function showResults() {
+                // Determine recommendation based on answers
+                let recommendation = 'mini';
+                
+                // Logic for recommendation
+                if (answers.capacity === 'large' || 
+                    answers.frequency === 'often' || 
+                    answers.location === 'indoor' || 
+                    answers.materials === 'yes') {
+                    recommendation = 'premium';
+                }
+                
+                // Create product HTML
+                let productHTML = '';
+                
+                if (recommendation === 'premium') {
+                    productHTML = `
+                        <div class="bg-gradient-to-br from-amber-50 to-amber-100 p-6 rounded-2xl border-2 border-amber-200">
+                            <h3 class="text-2xl font-bold text-amber-900 mb-4">✅ Шкаф "Премиум" — 60 000 ₽</h3>
+                            <img src="https://placehold.co/400x300/8B4513/FFFFFF?text=Премиум+шкаф" alt="Премиум шкаф" class="w-full h-48 object-cover rounded-xl mb-4">
+                            <ul class="space-y-2 mb-6 text-left">
+                                <li class="flex items-start"><span class="text-green-500 mr-2">•</span> <strong>Объём:</strong> до 20 кг</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">•</span> <strong>Размеры:</strong> 120×70×60 см</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">•</span> <strong>Усиленная конструкция</strong> с двойными стенками для лучшей термоизоляции</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">•</span> <strong>Расширенная комплектация:</strong> регулируемые полки, гидрометр, система контроля дыма</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">•</span> <strong>Индивидуальный дизайн:</strong> гравировка, выбор породы дерева</li>
+                            </ul>
+                            <p class="font-bold text-lg text-amber-800 text-center">Идеален, если вы коптите часто, хотите вялить много или развиваете кулинарный хобби.</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-2xl border-2 border-gray-200">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-4">Шкаф "Мини" — 40 000 ₽</h3>
+                            <img src="https://placehold.co/400x300/D2B48C/FFFFFF?text=Мини+шкаф" alt="Мини шкаф" class="w-full h-48 object-cover rounded-xl mb-4">
+                            <ul class="space-y-2 mb-6 text-left">
+                                <li class="flex items-start"><span class="text-gray-500 mr-2">•</span> <strong>Объём:</strong> до 10 кг</li>
+                                <li class="flex items-start"><span class="text-gray-500 mr-2">•</span> <strong>Размеры:</strong> 90×60×50 см</li>
+                                <li class="flex items-start"><span class="text-gray-500 mr-2">•</span> <strong>Идеален</strong> для семьи из 2–4 человек</li>
+                                <li class="flex items-start"><span class="text-gray-500 mr-2">•</span> <strong>Подходит</strong> для дачи, гаража, уличной зоны</li>
+                                <li class="flex items-start"><span class="text-gray-500 mr-2">•</span> <strong>Базовая комплектация:</strong> решётки, термометр, система вентиляции</li>
+                            </ul>
+                            <p class="text-gray-700 text-center">Лучший выбор, если вы начинаете или коптите нечасто.</p>
+                        </div>
+                    `;
+                } else {
+                    productHTML = `
+                        <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-2xl border-2 border-gray-200">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-4">Шкаф "Мини" — 40 000 ₽</h3>
+                            <img src="https://placehold.co/400x300/D2B48C/FFFFFF?text=Мини+шкаф" alt="Мини шкаф" class="w-full h-48 object-cover rounded-xl mb-4">
+                            <ul class="space-y-2 mb-6 text-left">
+                                <li class="flex items-start"><span class="text-gray-500 mr-2">•</span> <strong>Объём:</strong> до 10 кг</li>
+                                <li class="flex items-start"><span class="text-gray-500 mr-2">•</span> <strong>Размеры:</strong> 90×60×50 см</li>
+                                <li class="flex items-start"><span class="text-gray-500 mr-2">•</span> <strong>Идеален</strong> для семьи из 2–4 человек</li>
+                                <li class="flex items-start"><span class="text-gray-500 mr-2">•</span> <strong>Подходит</strong> для дачи, гаража, уличной зоны</li>
+                                <li class="flex items-start"><span class="text-gray-500 mr-2">•</span> <strong>Базовая комплектация:</strong> решётки, термометр, система вентиляции</li>
+                            </ul>
+                            <p class="text-gray-700 text-center">Лучший выбор, если вы начинаете или коптите нечасто.</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-amber-50 to-amber-100 p-6 rounded-2xl border-2 border-amber-200">
+                            <h3 class="text-2xl font-bold text-amber-900 mb-4">✅ Шкаф "Премиум" — 60 000 ₽</h3>
+                            <img src="https://placehold.co/400x300/8B4513/FFFFFF?text=Премиум+шкаф" alt="Премиум шкаф" class="w-full h-48 object-cover rounded-xl mb-4">
+                            <ul class="space-y-2 mb-6 text-left">
+                                <li class="flex items-start"><span class="text-green-500 mr-2">•</span> <strong>Объём:</strong> до 20 кг</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">•</span> <strong>Размеры:</strong> 120×70×60 см</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">•</span> <strong>Усиленная конструкция</strong> с двойными стенками для лучшей термоизоляции</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">•</span> <strong>Расширенная комплектация:</strong> регулируемые полки, гидрометр, система контроля дыма</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">•</span> <strong>Индивидуальный дизайн:</strong> гравировка, выбор породы дерева</li>
+                            </ul>
+                            <p class="font-bold text-lg text-amber-800 text-center">Идеален, если вы коптите часто, хотите вялить много или развиваете кулинарный хобби.</p>
+                        </div>
+                    `;
+                }
+                
+                recommendedProduct.innerHTML = productHTML;
+                resultsSection.classList.remove('hidden');
+                
+                // Scroll to results
+                window.scrollTo({
+                    top: resultsSection.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    </script>
+</body>
+</html>
